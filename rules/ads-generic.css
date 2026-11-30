@@ -1473,6 +1473,7 @@
 #adslot-site-header{display:none!important}
 #adslot-sticky-headerbar{display:none!important}
 #adslot-top-rectangle{display:none!important}
+#adslot1{display:none!important}
 #adslot2{display:none!important}
 #adslot3{display:none!important}
 #adslot300x250ATF{display:none!important}
@@ -12828,7 +12829,6 @@ div[id^="div-ads-"]{display:none!important}
 div[id^="google_dfp_"]{display:none!important}
 div[id^="gpt_ad_"]{display:none!important}
 div[id^="lazyad-"]{display:none!important}
-div[id^="optidigital-adslot"]{display:none!important}
 div[id^="rc-widget-"]{display:none!important}
 div[id^="st"][style^="z-index: 999999999;"]{display:none!important}
 div[id^="sticky_ad_"]{display:none!important}
