@@ -9193,6 +9193,7 @@
 .dcmads{display:none!important}
 .dd-ad{display:none!important}
 .dd-ad-container{display:none!important}
+.dd-dialog-wrapper .response__promoted{display:none!important}
 .deckAd{display:none!important}
 .deckads{display:none!important}
 .demand-supply{display:none!important}
@@ -12493,7 +12494,6 @@ DFP-AD{display:none!important}
 [data-d-ad-id]{display:none!important}
 [data-desktop-ad-id]{display:none!important}
 [data-dynamic-ads]{display:none!important}
-[data-ez-name]{display:none!important}
 [data-freestar-ad][id]{display:none!important}
 [data-id^="div-gpt-ad"]{display:none!important}
 [data-identity="adhesive-ad"]{display:none!important}
@@ -12876,7 +12876,6 @@ div[id^="mrec-leaderboard-"]{display:none!important}
 broadstreet-zone-container{display:none!important}
 #fallbackTerms.fallback-term-holder{display:none!important}
 #ads_top:not(a){display:none!important}
-.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox){display:none!important}
 .ads_container:not(.text-ad){display:none!important}
 iframe[scrolling="no"][sandbox*="allow-popups allow-modals"][style^="width: 100%; height: 100%; border: none;"]{display:none!important}
 #pk-status-message{display:none!important}
