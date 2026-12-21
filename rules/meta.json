@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T21:00:30.153Z",
+  "generated": "2026-12-21T11:55:28.424Z",
   "sources": [
     {
       "id": "easylist",
       "cat": "ads",
       "title": "EasyList",
-      "version": "202612142051",
+      "version": "202612211143",
       "ok": true
     },
     {
@@ -40,7 +40,7 @@
       "id": "easyprivacy",
       "cat": "privacy",
       "title": "EasyPrivacy",
-      "version": "202612142048",
+      "version": "202612211143",
       "ok": true
     },
     {
@@ -68,14 +68,14 @@
       "id": "cookies",
       "cat": "annoyances",
       "title": "Fanboy cookie banners",
-      "version": "2026-12-12 22:35 UTC",
+      "version": "2026-12-21 10:35 UTC",
       "ok": true
     },
     {
       "id": "fanboy-annoyance",
       "cat": "annoyances",
       "title": "Fanboy annoyances",
-      "version": "202612141535",
+      "version": "202612211100",
       "ok": true
     },
     {
@@ -88,51 +88,51 @@
   ],
   "categories": {
     "ads": {
-      "networkRules": 9250,
-      "firstBlockId": 2452,
-      "firstParamId": 9211,
-      "genericSelectors": 13494,
-      "siteSelectors": 17803,
-      "proceduralSelectors": 757,
-      "scriptletHosts": 39450,
-      "scriptletCalls": 68929,
-      "popupHosts": 2588
+      "networkRules": 9282,
+      "firstBlockId": 2466,
+      "firstParamId": 9243,
+      "genericSelectors": 13493,
+      "siteSelectors": 17846,
+      "proceduralSelectors": 760,
+      "scriptletHosts": 39467,
+      "scriptletCalls": 68954,
+      "popupHosts": 2589
     },
     "privacy": {
-      "networkRules": 10273,
-      "firstBlockId": 848,
-      "firstParamId": 10243,
+      "networkRules": 10298,
+      "firstBlockId": 849,
+      "firstParamId": 10268,
       "genericSelectors": 4,
       "siteSelectors": 18,
       "proceduralSelectors": 9,
       "scriptletHosts": 1285,
-      "scriptletCalls": 3483
+      "scriptletCalls": 3485
     },
     "security": {
-      "networkRules": 40,
+      "networkRules": 38,
       "firstBlockId": 1,
-      "firstParamId": 41,
+      "firstParamId": 39,
       "genericSelectors": 0,
       "siteSelectors": 0,
       "proceduralSelectors": 0,
       "scriptletHosts": 0,
       "scriptletCalls": 0,
-      "dangerousHosts": 18224
+      "dangerousHosts": 18083
     },
     "annoyances": {
-      "networkRules": 3399,
-      "firstBlockId": 555,
-      "firstParamId": 3399,
+      "networkRules": 3397,
+      "firstBlockId": 554,
+      "firstParamId": 3397,
       "genericSelectors": 26951,
-      "siteSelectors": 29725,
+      "siteSelectors": 29774,
       "proceduralSelectors": 589,
-      "scriptletHosts": 8726,
-      "scriptletCalls": 11844
+      "scriptletHosts": 8725,
+      "scriptletCalls": 11843
     }
   },
   "skipped": {
-    "skippedNetwork": 1778,
-    "skippedCosmetic": 385,
-    "skippedScriptlets": 1039
+    "skippedNetwork": 1781,
+    "skippedCosmetic": 402,
+    "skippedScriptlets": 1099
   }
 }

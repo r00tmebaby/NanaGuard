@@ -10965,6 +10965,7 @@
 .cspx-cookies-bar{display:none!important}
 .css-cookie-banner{display:none!important}
 .ct-cookie-consent-pop{display:none!important}
+.ct-cookies-content{display:none!important}
 .ct-ultimate-gdpr-cookie-fullPanel-overlay{display:none!important}
 .cta-cookie{display:none!important}
 .ctl_CookieWarning{display:none!important}
@@ -25011,7 +25012,6 @@ div > div + [aria-label="promo"][role="region"][data-ved]{display:none!important
 .vidSocialBar{display:none!important}
 .video--share{display:none!important}
 .video-page-social{display:none!important}
-.video-share{display:none!important}
 .video-share-b{display:none!important}
 .video-share-icons{display:none!important}
 .video-share-tools{display:none!important}
